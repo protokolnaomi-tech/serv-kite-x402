@@ -4,14 +4,25 @@
   "description": "Give OpenServ (SERV) agents a wallet: pay for any x402 service through Kite Passport, from an OpenServ agent capability or an MCP server.",
   "type": "module",
   "main": "dist/mcp.js",
-  "bin": { "serv-kite-x402-mcp": "dist/mcp.js" },
+  "bin": {
+    "serv-kite-x402-mcp": "dist/mcp.js"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "test": "vitest run",
     "agent": "node dist/agent.js",
-    "mcp": "node dist/mcp.js"
+    "mcp": "node dist/mcp.js",
+    "graph:demo": "npx tsx examples/serv-graph/demo.ts"
   },
-  "keywords": ["openserv", "serv", "kite", "x402", "mcp", "agent", "payments"],
+  "keywords": [
+    "openserv",
+    "serv",
+    "kite",
+    "x402",
+    "mcp",
+    "agent",
+    "payments"
+  ],
   "license": "MIT",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.0.0",
@@ -21,6 +32,7 @@
   "devDependencies": {
     "typescript": "^5.5.0",
     "vitest": "^2.0.0",
-    "@types/node": "^22.0.0"
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0"
   }
 }
